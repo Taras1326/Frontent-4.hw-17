@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f5f7fa;
+    font-family: Arial, sans-serif;
+  }
+  
+  .bild {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  
+    column-count: 4;
+    column-gap: 16px;
+  }
+  
+  @media (max-width: 1200px) {
+    .bild { column-count: 3; }
+  }
+  @media (max-width: 768px) {
+    .bild { column-count: 2; }
+  }
+  @media (max-width: 480px) {
+    .bild { column-count: 1; }
+  }
+  
+  .bild li {
+    break-inside: avoid;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .bild img {
+    width: 100%;
+    display: block;
+  }
+
+  .btn {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+  .btn:hover {
+    background-color: #0056b3;
+  }
